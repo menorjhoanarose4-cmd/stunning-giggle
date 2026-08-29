@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Study Space</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f7f3ed;
+            color: #333;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: white;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 25px;
+        }
+
+        .login {
+            background: #333;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px 8%;
+            background: #e8dfd2;
+        }
+
+        .hero-text {
+            width: 50%;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            background: #333;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+
+        .login-box {
+            background: white;
+            padding: 35px;
+            width: 280px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px #ccc;
+        }
+
+        .login-box h2 {
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .about {
+            text-align: center;
+            padding: 60px 15%;
+            background: white;
+        }
+
+        footer {
+            text-align: center;
+            background: #333;
+            color: white;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h2>Study Space</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Study Tips</a>
+            <a href="#">About</a>
+            <a href="#login">Login</a>
+        </nav>
+
+    </header>
+
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <p>WELCOME TO STUDY SPACE</p>
+
+            <h1>Focus. Learn. Achieve.</h1>
+
+            <p>
+                Improve your study habits, stay motivated,
+                and reach your academic goals.
+            </p>
+
+            <a href="#login" class="button">Start Studying</a>
+
+        </div>
+
+
+        <div class="login-box" id="login">
+
+            <h2>Student Login</h2>
+
+            <form>
+
+                <input type="text" placeholder="Username">
+
+                <input type="password" placeholder="Password">
+
+                <button class="login-btn" type="submit">
+                    Login
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <section class="about">
+
+        <h2>Study Smart</h2>
+
+        <p>
+            Good study habits can help you understand your lessons,
+            manage your time, and become a better student.
+        </p>
+
+        <p>
+            Stay focused and keep learning every day.
+        </p>
+
+    </section>
+</body>
+</html>
